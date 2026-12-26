@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cheap Agent",
+    "description": "前沿模型负责规划和决策，便宜的 OpenAI 兼容模型在独立 git worktree 里写代码，服务端自己跑测试，只有通过检查的改动才以未提交状态落回你的工作区。注册 cheapag_delegate、cheapag_research、cheapag_reply、cheapag_jobs、cheapag_land、cheapag_ping 六个模型工具，一段委派规则提示词，用户命令 /cheapag-allow、/cheapag-status、/cheapag-provider、/cheapag-model、/cheapag-clean、/cheapag-hook，以及可选的编辑守卫。项目代码只会在你于该仓库运行 /cheapag-allow 之后发送给你配置的便宜模型服务（DeepSeek、OpenRouter、OpenCode Go/Zen、Command Code、Ollama 或任意 OpenAI 兼容端点）。改动只落地为未提交修改，不会 commit 或 push。禁用插件会移除其工具、命令和守卫；已有的 .cheapag 任务目录与 worktree 仍保留在磁盘上。"
+  }
+}

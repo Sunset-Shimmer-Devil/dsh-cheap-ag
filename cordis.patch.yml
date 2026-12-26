@@ -1,0 +1,7 @@
+# dsh-cheap-ag bundle: one host plugin row. The plugin registers the
+# cheapag_* model tools, the /cheapag-* user commands, the delegation prompt
+# section and the optional edit guard. It reads its worker settings from the
+# project's cheapag.json and from ~/.config/cheapag/config.json.
+- insert:
+    - id: cheap-ag
+      name: dsh-cheap-ag

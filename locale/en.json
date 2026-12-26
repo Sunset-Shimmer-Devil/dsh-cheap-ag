@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cheap Agent",
+    "description": "Your frontier model plans; a cheap OpenAI-compatible worker writes the code in an isolated git worktree, and the server runs the tests that decide what lands uncommitted. Adds the cheapag_delegate, cheapag_research, cheapag_reply, cheapag_jobs, cheapag_land and cheapag_ping model tools, a delegation prompt section, user commands /cheapag-allow, /cheapag-status, /cheapag-provider, /cheapag-model, /cheapag-clean and /cheapag-hook, and an opt-in edit guard. Project code is sent to the worker provider you configure (DeepSeek, OpenRouter, OpenCode Go/Zen, Command Code, Ollama, or a custom OpenAI-compatible endpoint) only after you run /cheapag-allow in that repository. Changes land uncommitted; nothing is committed or pushed. Disable the plugin to remove its tools, commands and guard; existing .cheapag job folders and worktrees remain on disk."
+  }
+}

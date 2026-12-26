@@ -1,0 +1,4 @@
+node_modules/
+.cheapag/
+*.tgz
+.DS_Store

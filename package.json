@@ -1,0 +1,64 @@
+{
+  "name": "dsh-cheap-ag",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness port of cheap-ag: your frontier model plans, a cheap model writes the code in an isolated git worktree, and tests decide what lands.",
+  "license": "MIT",
+  "author": "Sunset-Shimmer-Devil",
+  "homepage": "https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cheap-agent",
+    "cheap-ag",
+    "mcp",
+    "delegation",
+    "cost",
+    "agent"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "bin": {
+    "dsh-cheapag": "./bin/dsh-cheapag.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "node --check lib/index.js && node --check bin/dsh-cheapag.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.4",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2 <0.3.0-0"
+  }
+}

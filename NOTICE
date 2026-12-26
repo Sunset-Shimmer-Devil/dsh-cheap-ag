@@ -1,0 +1,13 @@
+dsh-cheap-ag is a DeepSeek Harness port of cheap-ag by Muaaz Khan
+(https://github.com/muaaz9329/cheap-ag, npm: cheap-agent, MIT licensed).
+
+The plugin keeps the upstream design: the frontier model plans and decides,
+a cheap OpenAI-compatible worker writes code in an isolated git worktree, and
+the server verifies the work before it lands uncommitted. Portions of the
+permission lists, plan grammar, verification/reporting format and worker
+prompt are adapted from the upstream MIT-licensed source. The original
+copyright and licence are retained in LICENSE.
+
+DSH-specific additions: native model tools (cheapag_*), user slash commands
+(/cheapag-*), a system-prompt section, and an optional edit guard that uses
+DSH's tool-guard extension point instead of Claude Code/Codex hooks.
